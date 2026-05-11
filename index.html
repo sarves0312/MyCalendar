@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Calendar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="main-title">MY CALENDAR</h1>
+
+    <div class="calendar-container">
+        <div class="header">
+            <div class="selectors">
+                <select id="monthSelect"></select>
+                <select id="yearSelect"></select>
+            </div>
+        </div>
+        
+        <div class="calendar-grid">
+            <!-- Day Headers -->
+            <div class="day-header">Sun</div>
+            <div class="day-header">Mon</div>
+            <div class="day-header">Tue</div>
+            <div class="day-header">Wed</div>
+            <div class="day-header">Thu</div>
+            <div class="day-header">Fri</div>
+            <div class="day-header">Sat</div>
+            
+            <!-- This container will hold the dates -->
+            <div id="datesContainer" class="dates-contents"></div>
+        </div>
+    </div>
+
+    <!-- To-Do Modal -->
+    <div id="todoModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3 id="modalDateTitle">Tasks</h3>
+            <div class="input-group">
+                <input type="text" id="todoInput" placeholder="Enter task...">
+                <button id="addBtn">Add</button>
+            </div>
+            <ul id="todoList"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

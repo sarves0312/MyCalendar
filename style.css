@@ -1,0 +1,164 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e3f2fd; /* Baby Blue */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+.main-title {
+    font-family: "Times New Roman", Times, serif;
+    color: #0d47a1; /* Dark Blue */
+    font-size: 4rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.calendar-container {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 1000px;
+}
+
+.header {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.selectors select {
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #90caf9;
+    border-radius: 8px;
+    color: #0d47a1;
+    font-weight: bold;
+    outline: none;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); /* Forces 7 columns */
+    gap: 10px;
+}
+
+.day-header {
+    background-color: #1976d2; /* Primary Blue */
+    color: white;
+    padding: 15px 0;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.dates-contents {
+    display: contents; /* CRITICAL: Fixes vertical line issue */
+}
+
+.date-box {
+    height: 120px;
+    background-color: #fff;
+    border: 1px solid #bbdefb;
+    border-radius: 8px;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.date-box:hover {
+    background-color: #e3f2fd;
+    border-color: #1976d2;
+}
+
+.today {
+    background-color: #bbdefb !important;
+    border: 2px solid #0d47a1;
+}
+
+.empty-box {
+    background: transparent;
+    border: none;
+    cursor: default;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 100;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 10% auto;
+    padding: 25px;
+    width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close {
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#todoInput {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#addBtn {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#todoList {
+    list-style: none;
+    padding: 0;
+}
+
+#todoList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background: #f9f9f9;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+.del-btn {
+    background-color: #d32f2f;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
